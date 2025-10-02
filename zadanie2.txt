@@ -1,0 +1,31 @@
+
+using System;
+class Program
+{
+    static void Main(string[] args)
+    {
+        Calculator calculator = new Calculator();
+        calculator.sum();
+        calculator.minus();
+    }
+}
+class Calculator
+{
+    public float number = 10.0F;
+    public void sum()
+    {
+        float number1 = 0;
+        number1 = number + 1;
+        Console.WriteLine($"счетчик:{number1}");
+    }
+
+    public void minus()
+    {
+        float number2 = 0;
+        number2 = number - 1;
+        Console.WriteLine($"счетчик:{number2}");
+    }
+
+}
+
+
