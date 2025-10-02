@@ -1,0 +1,47 @@
+using System;
+class Program
+{
+
+    static void Main()
+    {
+        Sum sum = new Sum();
+        sum.Info();
+        sum.Rename(47, 3);
+        sum.Diff();
+        sum.Min();
+    }
+    class Sum
+    {
+        public int number1 = 11;
+        public int number2 = 45;
+
+        public void Info()
+        {
+            Console.WriteLine($"Число 1: {number1}, число 2 {number2}");
+        }
+        public void Rename(int num1, int num2)
+        {
+            this.number1 = num1;
+            this.number2 = num2;
+            Console.WriteLine($"Новое число 1 : {number1}, новое число 2 :{number2}");
+        }
+        public void Diff()
+        {
+            int raznost  = number1 - number2;
+            Console.WriteLine($"Разность: {raznost}");
+        }
+        public void Min()
+        {
+            if (number1 < number2)
+            {
+                Console.WriteLine($"Минимальное: {number1}");
+            }
+            else
+            {
+                Console.WriteLine($"Минимальное: {number2}");
+            }
+        }
+
+    }
+
+}
